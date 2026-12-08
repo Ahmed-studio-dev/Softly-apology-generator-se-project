@@ -1,0 +1,18 @@
+SOFTLY — APOLOGY GENERATOR V2 | START HERE
+
+1) ZIP ko Extract All karo.
+2) Apology_Studio_V2_FINAL folder kholo (is ke andar README.md, package.json aur START_WINDOWS.bat hon).
+3) Agar Node.js install nahin hai to nodejs.org se LTS version install karo.
+4) START_WINDOWS.bat par double-click karo aur browser mein http://localhost:3000 open karo.
+5) Form mein incident likho, relationship/tone/language select karo, Generate dabao.
+6) 3 paragraph-style options dekho, aik edit karo, Review aur Preview Revision use karo.
+7) CMD terminal mein project folder se npm test run karo — expected 15 passing tests.
+8) PPT: presentation/01_Softly_Elite_20_Slide_Presentation.pptx
+9) English medium speaking script: presentation/02_English_3_Member_Speaking_Script.docx
+10) Roman Urdu technical/viva guide: documentation/03_Complete_Roman_Urdu_Technical_Viva_Guide.docx
+11) Naya accurate SRS: documentation/01_Current_SRS_V2.docx
+12) GitHub update ke liye GITHUB_PUSH_STEPS_ROMAN_URDU.txt follow karo.
+
+IMPORTANT: GitHub par sirf ZIP upload mat karna. Extracted folder KI CONTENTS commit/push karna.
+Purane V1 documents archive_v1 mein history ke liye hain. Current submission ke liye V2 SRS aur 15-test report use karo.
+Default app rule-based hai (trained AI model nahi). Optional provider unverified hai.

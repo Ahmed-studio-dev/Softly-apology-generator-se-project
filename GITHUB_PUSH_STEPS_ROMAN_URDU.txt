@@ -1,0 +1,14 @@
+GITHUB PAR COMPLETE V2 PROJECT PUSH KARNE KA SAFE TAREEQA
+
+Existing public repo: https://github.com/Ahmed-studio-dev/apology-generator-se-project
+
+STEP 1: V2 ZIP 'Extract All' karo aur naye project ko PC par START_WINDOWS.bat se chala kar check karo.
+STEP 2: GitHub Desktop kholo. File > Clone repository > URL mein existing repo link paste karo > Clone.
+STEP 3: Desktop ki clone location File Explorer mein kholo. Is folder ke andar hidden '.git' folder hota hai — ISAY KABHI DELETE MAT KARNA. Clone folder ka backup bhi bana lo.
+STEP 4: Purane project ke files/folders (purana frontend/backend/documentation, README.md, etc.) clone ke andar se remove karo, MAGAR '.git' folder ko untouched rakho. Agar hidden items nazar aa rahe hain to deletion se pehle '.git' ko ensure exclude karo.
+STEP 5: Extracted 'Apology_Studio_V2_FINAL' folder ke ANDAR ki saari contents clone folder ke ANDAR paste karo (outer folder ko nested mat bana dena). Hidden '.github' folder, '.gitignore' aur '.env.example' bhi include hon.
+STEP 6: GitHub Desktop mein changed/deleted/new files review karo. Commit message: 'Apology Studio V2 — revised generator, blush UI, updated SRS and tests'. 'Commit to main' phir 'Push origin' karo.
+STEP 7: GitHub web page ko refresh karo. Repo root par README.md, package.json, backend/, frontend/, documentation/, presentation/, screenshots/ aur testing/ nazar ane chahiye.
+STEP 8: Actions mein latest test job green ho to achha. PC par bhi 'npm test' 15 pass check karo.
+
+IMPORTANT: GitHub par sirf ZIP upload mat karna. '.env', API keys, private saved drafts, 'data/' aur 'node_modules/' upload mat karna. Local code aur GitHub repo alag rehte hain: ZIP milne se GitHub khud update nahi hota. Agar original LMS link isi repo ka diya hai to URL change nahi hoga, lekin code push karna zaroori hai.

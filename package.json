@@ -1,0 +1,10 @@
+{
+  "name": "apology-studio-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Apology Studio: premium local-first, multilingual, rule-based apology editor",
+  "main": "backend/server.js",
+  "scripts": {"start": "node backend/server.js", "test": "node --test testing/*.test.js"},
+  "engines": {"node": ">=18"},
+  "license": "UNLICENSED"
+}
